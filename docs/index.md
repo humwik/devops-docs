@@ -31,3 +31,5 @@ https://humwik.github.io/devops-docs/
 ## Дополнительные материалы
 
 См. [журнал типовых инцидентов](incidents.md).
+
+
