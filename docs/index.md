@@ -32,6 +32,4 @@ https://humwik.github.io/devops-docs/
 
 См. [журнал типовых инцидентов](incidents.md).
 
-## Проверка CI
 
-Тестовая ссылка: [несуществующая инструкция](missing-guide.md).
